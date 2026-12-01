@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md Arman | Future Innovator</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{--blue:#00d9ff;--dark:#050914;--white:#f1f7ff}
+body{font-family:Arial,sans-serif;background:var(--dark);color:var(--white);overflow-x:hidden}
+#particles{position:fixed;inset:0;z-index:-1;pointer-events:none}
+body:before{content:"";position:fixed;width:500px;height:500px;background:#0077ff;filter:blur(180px);opacity:.17;top:10%;left:20%;z-index:-2}
+header{position:sticky;top:0;z-index:100;background:rgba(5,9,20,.9);backdrop-filter:blur(15px);border-bottom:1px solid #173c60;padding:18px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;font-weight:bold;color:var(--blue);letter-spacing:2px}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px;transition:.3s}
+nav a:hover{color:var(--blue)}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:55px 20px}
+.profile-frame{width:190px;height:190px;padding:7px;border-radius:50%;border:2px solid var(--blue);background:linear-gradient(135deg,#00d9ff,#1765ff,#8b5cf6);box-shadow:0 0 25px #00d9ff88,0 0 65px #0077ff44;margin-bottom:28px;animation:float 3s ease-in-out infinite}
+.profile-photo{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 25%;border:4px solid #071324;display:block}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.hero h1{font-size:clamp(38px,8vw,75px);color:var(--blue);text-shadow:0 0 25px #00d9ff77;margin-bottom:12px}
+.hero h3{font-size:21px;margin-bottom:15px}
+.hero p{color:#a9bdd5;max-width:620px;line-height:1.8}
+.btn{display:inline-block;margin:24px 7px 0;padding:13px 25px;background:linear-gradient(90deg,#00aaff,#00e5ff);border-radius:30px;text-decoration:none;color:#00111e;font-weight:bold;transition:.3s}
+.btn:hover{transform:translateY(-5px);box-shadow:0 0 25px #00d9ff88}
+.outline{background:transparent;border:1px solid var(--blue);color:var(--blue)}
+section{padding:75px 8%}
+.heading{font-size:32px;text-align:center;color:var(--blue);margin-bottom:38px}
+.card{background:linear-gradient(145deg,#132440,#0a1222);border:1px solid #25466a;border-radius:18px;padding:25px;box-shadow:0 10px 35px #0006;transition:.35s}
+.card:hover{transform:translateY(-7px);border-color:var(--blue);box-shadow:0 0 25px #00bfff33}
+.about{max-width:850px;margin:auto;line-height:2.2}
+.about span{color:var(--blue);font-weight:bold}
+.skills,.unique{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px}
+.skill{text-align:center;font-size:17px}
+.skill-icon{font-size:35px;margin-bottom:12px}
+.progress{height:7px;background:#26374e;border-radius:10px;margin-top:15px;overflow:hidden}
+.progress div{height:100%;background:linear-gradient(90deg,#007aff,#00e5ff);border-radius:10px}
+.achievement{max-width:700px;margin:auto;text-align:center;line-height:1.8}
+.big{font-size:65px;margin-bottom:12px}
+.book-section{display:flex;justify-content:center}
+.book{width:300px;min-height:380px;padding:25px;text-align:center;border-radius:10px 25px 25px 10px;border:2px solid #49caff;background:linear-gradient(145deg,#123f75,#06152c);box-shadow:12px 12px 0 #020914,18px 18px 30px #00bfff44;transform:perspective(800px) rotateY(-8deg);transition:.5s}
+.book:hover{transform:perspective(800px) rotateY(0) translateY(-8px)}
+.atom{font-size:75px;color:#63e7ff;margin:25px 0}
+.book h3{font-size:24px;line-height:1.5}
+.book p{margin-top:14px;color:#c6e9ff}
+.clock{text-align:center;font-size:30px;color:var(--blue);font-weight:bold;letter-spacing:3px}
+footer{padding:30px;text-align:center;background:#0c1628;border-top:1px solid #25466a;color:#a9bdd5;line-height:2}
+#top{position:fixed;bottom:22px;right:18px;border:0;border-radius:50%;padding:13px 17px;background:var(--blue);font-size:20px;cursor:pointer;display:none;z-index:99}
+@media(max-width:700px){header{flex-direction:column;gap:16px}nav{justify-content:center;gap:13px}nav a{font-size:12px}section{padding:60px 6%}.heading{font-size:27px}.hero{min-height:78vh}.profile-frame{width:165px;height:165px}}
+</style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<header>
+  <div class="logo">✦ MD ARMAN</div>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#achievement">Achievement</a><a href="#book">Physics</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="profile-frame">
+    <img class="profile-photo" src="data:image/jpeg;base64,UklGRtQUAABXRUJQVlA4WAoAAAAgAAAACwMA/wUASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg5hIAAHAuAZ0BKgwDAAY+bTaaSaQjIqEgVVgIgA2JaW7hd2Eb3Cv754g+Onzz7e/2/nS9ReY/8r+9P7/+3ejHgD8jtQL8e/nX+d30m0H/J9QvvV5zs25WfoB+LTpUeufYV/XoBT4Iaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QZBDVUmu20XCDIIaqk122i4QXrEVnlEczTYXIVYaOR4oDOUtouEGQQ1VJrttFwgyCGqpMKHdL6UacsZVCsR5A8GJ//U//VugSFw/4BYXwhM88AVQpPTypBspUj7LxHOlAlEX7yCn2ttouEGQQ1VJrttFwgyCGqOnGIMkH9upeSvKE1wSt7/uIcgJbpXEABlHEQHx0sadTNEAqHaCjvxEFYDocstKP7O1pSYsNyLk/rgQKue7lr0VcIMghqqTXbaLhBkELyUwBNtBsdwP1+Fp+pj5s1SUAszDGbE/86WRbIZkNAPlmN6XAsUhFwfpJzYhMagR32H5fxty16KuEGQQ1VJrttFwgyCF5PyVgE+iuBTcXgBFtINV8Ze9KrFR5TDG8xBX952ayETBSi46bpEIeF4m1KOTIIaqk122i4QZBDVUmu20W+kZM3jCb7Lb0K+FX/x9VhT/ZiirTNzhP/80zlIKa0RT7DrWDngr6XnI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" alt="Md Arman profile photo">
+  </div>
+  <h1>MD ARMAN</h1>
+  <h3>B.Tech Student | Future Innovator</h3>
+  <p>Welcome to my digital world. I enjoy learning new technologies, building creative ideas and improving myself every day.</p>
+  <div><a href="#about" class="btn">Explore My Profile</a><a href="#skills" class="btn outline">My Skills</a></div>
+</div>
+
+<section id="about">
+  <h2 class="heading">👨‍🎓 ABOUT ME</h2>
+  <div class="card about">
+    <p><span>Name:</span> Md Arman</p>
+    <p><span>Registration No:</span> 261FA04550</p>
+    <p><span>Section:</span> 17</p>
+    <p><span>Education:</span> B.Tech</p>
+    <p><span>Field:</span> Computer Science</p>
+    <p><span>Interests:</span> Coding, Technology and Physics</p>
+    <p><span>Goal:</span> Become a skilled developer and future entrepreneur.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="heading">💻 MY TECHNICAL SKILLS</h2>
+  <div class="skills">
+    <div class="card skill"><div class="skill-icon">©️</div><h3>C</h3><div class="progress"><div style="width:75%"></div></div></div>
+    <div class="card skill"><div class="skill-icon">⚙️</div><h3>C++</h3><div class="progress"><div style="width:65%"></div></div></div>
+    <div class="card skill"><div class="skill-icon">🐍</div><h3>Python</h3><div class="progress"><div style="width:55%"></div></div></div>
+    <div class="card skill"><div class="skill-icon">🌐</div><h3>JavaScript</h3><div class="progress"><div style="width:50%"></div></div></div>
+    <div class="card skill"><div class="skill-icon">🎨</div><h3>HTML & CSS</h3><div class="progress"><div style="width:70%"></div></div></div>
+    <div class="card skill"><div class="skill-icon">🧠</div><h3>Problem Solving</h3><div class="progress"><div style="width:65%"></div></div></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="heading">✨ OTHER SKILLS</h2>
+  <div class="unique">
+    <div class="card"><h3>🤝 Teamwork</h3><p>Working together and sharing ideas.</p></div>
+    <div class="card"><h3>🗣️ Communication</h3><p>Improving speaking and presentation skills.</p></div>
+    <div class="card"><h3>💡 Creative Thinking</h3><p>Exploring new ideas and solutions.</p></div>
+    <div class="card"><h3>🎯 Time Management</h3><p>Managing tasks and learning consistently.</p></div>
+  </div>
+</section>
+
+<section id="achievement">
+  <h2 class="heading">🏆 ACHIEVEMENT & INTERESTS</h2>
+  <div class="card achievement">
+    <div class="big">🏃‍♂️</div><h2>RUNNING</h2>
+    <p>Running is one of my favourite activities. It teaches me discipline, consistency and determination.</p>
+    <h3 style="margin-top:18px">Never Stop Moving Forward!</h3>
+  </div>
+</section>
+
+<section id="book">
+  <h2 class="heading">📚 PHYSICS CORNER</h2>
+  <div class="book-section">
+    <div class="book">
+      <p>MY FAVOURITE BOOK</p><div class="atom">⚛</div>
+      <h3>CONCEPTS OF PHYSICS</h3><p>H.C. VERMA</p>
+      <hr style="margin:20px 0;border-color:#56dfff">
+      <p>PHYSICS • SCIENCE • KNOWLEDGE</p><p>Explore the world through Physics.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="heading">🚀 MY FUTURE VISION</h2>
+  <div class="unique">
+    <div class="card"><h3>💻 Technology</h3><p>Develop strong programming knowledge.</p></div>
+    <div class="card"><h3>📊 Data Analysis</h3><p>Explore data and discover useful insights.</p></div>
+    <div class="card"><h3>🏢 Entrepreneurship</h3><p>Build something meaningful of my own.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="heading">⏰ DIGITAL CLOCK</h2>
+  <div class="card clock" id="clock">00:00:00</div>
+</section>
+
+<footer>
+  <h3>✦ MD ARMAN</h3>
+  <p>Dream Big | Learn Daily | Build the Future</p>
+  <p>© 2026 Md Arman | Personal Portfolio</p>
+</footer>
+<button id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<script>
+function updateClock(){
+  document.getElementById("clock").textContent = new Date().toLocaleTimeString();
+}
+updateClock();
+setInterval(updateClock,1000);
+
+window.addEventListener("scroll",()=>{
+  document.getElementById("top").style.display = window.scrollY>300 ? "block":"none";
+});
+
+const canvas=document.getElementById("particles");
+const ctx=canvas.getContext("2d");
+let particles=[];
+function resize(){
+  canvas.width=window.innerWidth;
+  canvas.height=window.innerHeight;
+}
+window.addEventListener("resize",resize);
+resize();
+for(let i=0;i<65;i++){
+  particles.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,size:Math.random()*2+1,speed:Math.random()*.6+.2});
+}
+function animate(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  particles.forEach(p=>{
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+    ctx.fillStyle="#00cfff";
+    ctx.shadowBlur=12;
+    ctx.shadowColor="#00cfff";
+    ctx.fill();
+    p.y-=p.speed;
+    if(p.y<0){p.y=canvas.height;p.x=Math.random()*canvas.width;}
+  });
+  requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
